@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belize Food Book</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f8f8f8; }
+        header { background: #009688; color: white; padding: 10px; text-align: center; }
+        h1 { margin: 0; }
+        .container { padding: 10px; }
+        .card { background: white; margin: 10px 0; padding: 10px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .district { font-weight: bold; cursor: pointer; color: #009688; }
+        .city { margin-left: 20px; cursor: pointer; color: #555; }
+        #submissionForm { margin-top: 20px; }
+        input, select { display: block; width: 100%; padding: 8px; margin: 5px 0; }
+        button { background: #009688; color: white; padding: 10px; border: none; cursor: pointer; width: 100%; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Belize Food Book</h1>
+    </header>
+    <div class="container">
+        <div id="districtList"></div>
+        <div id="vendorList"></div>
+        <h2>Submit a New Food Place</h2>
+        <form id="submissionForm">
+            <input type="text" id="vendorName" placeholder="Vendor Name" required>
+            <input type="text" id="foodType" placeholder="Food Type" required>
+            <select id="district" required>
+                <option value="">Select District</option>
+                <option>Corozal</option>
+                <option>Orange Walk</option>
+                <option>Belize District</option>
+                <option>Cayo</option>
+                <option>Stann Creek</option>
+                <option>Toledo</option>
+            </select>
+            <input type="text" id="city" placeholder="City/Town" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
